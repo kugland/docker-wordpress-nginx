@@ -1,4 +1,4 @@
-FROM nginx:1.31.10-alpine
+FROM nginx:1.31.11-alpine
 
 LABEL org.opencontainers.image.title="wordpress-nginx" \
       org.opencontainers.image.description="nginx docker image for my WordPress stack" \
